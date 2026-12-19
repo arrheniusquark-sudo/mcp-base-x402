@@ -1,0 +1,2 @@
+{"name":"mcp-base-x402","version":"1.0.0","type":"module","license":"MIT","bin":{"mcp-base-x402":"./index.mjs"},"scripts":{"start":"node index.mjs"},"description":"MCP server wrapping paid Base/EVM x402 tools (0.03-0.05 USDC/request)"}
+
