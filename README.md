@@ -27,3 +27,5 @@ MCP (Model Context Protocol) wrapper for paid Base/EVM x402 tools. Exposes the l
 3. The paid retry returns the tool result as JSON.
 
 Companion repos: [evm-decoder-x402](https://github.com/arrheniusquark-sudo/evm-decoder-x402) · [abi-selector-x402](https://github.com/arrheniusquark-sudo/abi-selector-x402)
+
+[![arrheniusquark-sudo/mcp-base-x402 MCP server](https://glama.ai/mcp/servers/@arrheniusquark-sudo/mcp-base-x402/badges/score.svg)](https://glama.ai/mcp/servers/@arrheniusquark-sudo/mcp-base-x402)
